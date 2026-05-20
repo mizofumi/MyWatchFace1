@@ -1,0 +1,64 @@
+{
+    "displayName": "MyWatchFace1",
+    "uuid": "bcff5e59-fdf5-4175-8bed-78e3b6e892dc",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+        "aplite",
+        "basalt",
+        "chalk",
+        "diorite",
+        "emery",
+        "flint",
+        "gabbro"
+    ],
+    "watchapp": {
+        "watchface": true
+    },
+    "messageKeys": {
+        "dummy": 10000
+    },
+    "resources": {
+        "media": [
+            {
+                "type": "png",
+                "name": "BG_1",
+                "file": "1.png"
+            },
+            {
+                "type": "png",
+                "name": "BG_2",
+                "file": "2.png"
+            },
+            {
+                "type": "png",
+                "name": "BG_3",
+                "file": "3.png"
+            },
+            {
+                "type": "png",
+                "name": "BG_4",
+                "file": "4.png"
+            },
+            {
+                "type": "png",
+                "name": "BG_5",
+                "file": "5.png"
+            },
+            {
+                "type": "png",
+                "name": "BG_6",
+                "file": "6.png"
+            }
+        ]
+    },
+    "name": "MyWatchFace1",
+    "shortName": "MyWatchFace1",
+    "longName": "MyWatchFace1",
+    "versionLabel": "1.0.0",
+    "companyName": "MakeAwesomeHappen",
+    "appKeys": {
+        "dummy": 10000
+    },
+    "capabilities": []
+}

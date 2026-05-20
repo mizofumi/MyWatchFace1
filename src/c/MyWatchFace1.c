@@ -43,10 +43,8 @@ static void s_tick_handler(struct tm *t, TimeUnits units_changed) {
       snprintf(time_buf, sizeof(time_buf), "%02d %02d", t2->tm_hour, t2->tm_min);
     }
     text_layer_set_text(s_time_layer, time_buf);
-    if (s_elapsed_sec % BG_INTERVAL_SEC == 0) {
-      s_frame_index++;
-      s_update_background();
-    }
+    s_frame_index++;
+    s_update_background();
   }
   if ((units_changed & MINUTE_UNIT) != 0) {
     s_elapsed_sec = 0;
